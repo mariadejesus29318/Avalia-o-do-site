@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechPulse Eventos</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #080b14;
+            color: white;
+        }
+
+        header {
+            background: #0d1220;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            color: #00e5ff;
+            font-family: Arial, sans-serif;
+            font-size: 32px;
+        }
+
+        nav div {
+            display: flex;
+            gap: 20px;
+        }
+
+        nav p {
+            margin: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            color: #00e5ff;
+        }
+
+        section {
+            padding: 70px 8%;
+        }
+
+        #inicio {
+            min-height: 90vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        #inicio h2 {
+            font-size: 50px;
+            color: #00e5ff;
+            margin-bottom: 20px;
+        }
+
+        #inicio p {
+            font-size: 18px;
+            margin-bottom: 8px;
+        }
+
+        /* FOTO DO EVENTO */
+
+        #inicio img {
+            width: 300px;
+            height: 300px;
+            object-fit: cover;
+            margin-top: 20px;
+            margin-bottom: 20px;
+        }
+
+        .botao {
+            background: #00e5ff;
+            color: #000;
+            padding: 14px 25px;
+            margin-top: 20px;
+            width: fit-content;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        section h2 {
+            text-align: center;
+            color: #00e5ff;
+            margin-bottom: 30px;
+        }
+
+        #sobre,
+        #programacao {
+            background: #0d1220;
+            padding: 70px 8%;
+        }
+
+        #sobre p {
+            max-width: 800px;
+            margin: 15px auto;
+            text-align: center;
+            color: #ccc;
+        }
+
+        .items {
+        display: grid;
+         grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        }
+
+        .item {
+        background: #111827;
+        padding: 25px;
+        text-align: center;
+        border-radius: 12px;
+        margin: 10px;
+        }
+
+        .item img {
+        width: 110px;
+        height: 110px;
+        border-radius: 50%;
+        margin-bottom: 10px;
+        object-fit: cover;
+        }
+
+        h3 {
+            color: #39ff88;
+        }
+
+        p {
+            color: #ccc;
+        }
+
+        .programacao {
+            max-width: 600px;
+            margin: auto;
+        }
+
+        .programacao p {
+            background: #111827;
+            padding: 15px;
+            margin: 10px 0;
+            border-left: 4px solid #00e5ff;
+        }
+
+        form {
+            max-width: 500px;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+        }
+
+        label {
+            color: #39ff88;
+        }
+
+        input,
+        select {
+            padding: 12px;
+            background: #111827;
+            color: white;
+            border: 1px solid #273958;
+            border-radius: 6px;
+            width: 100%;
+        }
+
+        button {
+            padding: 13px;
+            background: #00e5ff;
+            border: none;
+            border-radius: 6px;
+            font-weight: bold;
+            
+        }
+
+        button:hover {
+            background: #39ff88;
+        }
+
+        #mensagem {
+            text-align: center;
+            margin-top: 20px;
+            color: #39ff88;
+        }
+
+        header {
+            background: #05070d;
+            padding: 25px;
+            text-align: center;
+            color: #888;
+        }
+
+
+
+        header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+        nav div {
+                flex-wrap: wrap;
+                justify-content: center;
+        }
+
+    #inicio h2 {
+    font-size: 38px;
+    }
+
+        
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1> TechPulse </h1>
+
+<nav>
+
+<div>
+
+<p>
+<a href="#inicio">Início</a>
+</p>
+
+<p>
+<a href="#sobre">Sobre</a>
+</p>
+
+<p>
+<a href="#palestrantes">Palestrantes</a>
+</p>
+
+<p>
+<a href="#programacao">Programação</a>
+</p>
+
+<p>
+<a href="#inscricao">Inscrição</a>
+</p>
+
+</div>
+
+</nav>
+
+</header>
+
+
+<main>
+
+<section id="inicio">
+
+<h2>Workshop TechPulse</h2>
+
+<!-- FOTO DO EVENTO -->
+<Center><img
+src="computador 1.webp" alt="Foto do evento" width="300"
+height="300">
+ </Center>
+
+
+<p>
+                Tecnologia, inovação e conhecimento em um único evento.
+</p>
+
+<p>
+                03 de Agosto de 2026
+</p>
+
+<p>Uberaba - MG </p>
+
+<p href="#inscricao" class="botao">
+                Quero me inscrever</p>
+
+</section>
+<section id="sobre">
+
+<h2>Sobre o Workshop</h2>
+<p>
+Evento presencial para estudantes de TI,
+desenvolvedores iniciantes e entusiastas de tecnologia.</p>
+
+<p> Palestras, atividades práticas e networking. </p>
+</section>
+<section id="palestrantes">
+
+<h2>Palestrantes</h2>
+<div class="items">
+
+<div class="item">
+
+<img
+src="https://randomuser.me/api/portraits/men/32.jpg"
+alt="João Silva">
+
+<h3>João Silva</h3>
+
+</div>
+
+
+<div class="item">
+
+<img src="professor1.png" alt="Ana Souza">
+
+<h3>Ana Souza</h3>
+
+<p> Inteligência Artificial </p>
+
+</div>
+
+<div class="item">
+<img src="https://randomuser.me/api/portraits/men/45.jpg"
+alt="Carlos Lima">
+
+<h3>Carlos Lima</h3>
+
+<p> Cloud Computing </p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section id="programacao">
+
+<h2>Programação</h2>
+
+<div class="programacao">
+
+<p> 09:00 — Credenciamento </p>
+
+<p> 10:00 — Desenvolvimento Web </p>
+
+<p> 11:30 — Inteligência Artificial </p>
+
+<p> 14:00 — Workshop Prático </p>
+
+<p> 16:00 — Networking </p>
+
+<p> 17:00 — Encerramento </p>
+
+</div>
+</section>
+<section id="inscricao">
+
+<h2>Faça sua inscrição</h2>
+
+<form id="formulario">
+
+<label for="nome">
+Nome:
+</label>
+
+<input
+type="text" id="nome" placeholder="Digite seu nome">
+
+
+<label for="email">
+E-mail:</label>
+
+<input type="email"id="email" placeholder="Digite seu e-mail">
+<label for="experiencia">Experiência:
+</label> 
+<select id="experiencia">
+<option value="">
+Selecione
+</option>
+
+<option value="iniciante">
+Iniciante
+</option>
+<option value="intermediario">
+Intermediário
+</option>
+
+<option value="avancado">
+ Avançado
+</option>
+
+</select>
+
+
+<button type="submit">
+Enviar inscrição
+</button>
+
+</form>
+
+<p id="mensagem"></p>
+
+</section>
+</main>
+
+
+<div>
+
+        <p>
+            2026 TechPulse Eventos
+        </p>
+
+        <br>
+
+        <p>
+            Instagram | Linkedin | YouTube
+        </p>
+
+</div>
+
+
+<script>
+
+const formulario =
+document.getElementById("formulario");
+
+const mensagem = document.getElementById("mensagem");
+
+formulario.addEventListener("submit",function(event) {
+
+event.preventDefault();
+
+mensagem.textContent =
+                    "Inscrição enviada com sucesso!";
+
+            }
+        );
+
+</script>
+
+</body>
+
+</html>
+
+>
